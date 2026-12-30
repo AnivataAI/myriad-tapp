@@ -1,7 +1,7 @@
 # Tapp 安全沙箱
 
 本文说明当前 Tapp Page、Widget 与 headless core 的浏览器隔离边界。整体运行链路见
-[Tapp 架构](https://github.com/Myriad-You/Myriad/blob/preview/docs/development/tapp/ARCHITECTURE.md)，可调用能力见 [SDK API](API_REFERENCE.md)。
+[Tapp 架构](https://github.com/AnivataAI/Myriad/blob/preview/docs/development/tapp/ARCHITECTURE.md)，可调用能力见 [SDK API](API_REFERENCE.md)。
 
 ## 安全边界
 

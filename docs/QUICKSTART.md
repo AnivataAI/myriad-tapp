@@ -41,11 +41,11 @@ myriad-tapp pack .
 成功后，在 Myriad 的 Tapp 管理页或商店选择安装，上传
 `dist/{manifest.id}.tapp`（或从商店安装）。宿主会弹出 **安装确认**（`InstallTappDialog`）
 展示申请权限；服务器经 `POST /api/tapps/install-file` / `install` 写入安装态。浏览器
-处理登录 Cookie 和 CSRF。接口见 [Tapp REST API](https://github.com/Myriad-You/Myriad/blob/preview/docs/development/tapp/REST_API.md#需要登录的变更路由)，
+处理登录 Cookie 和 CSRF。接口见 [Tapp REST API](https://github.com/AnivataAI/Myriad/blob/preview/docs/development/tapp/REST_API.md#需要登录的变更路由)，
 包格式见 [`.tapp` 文件格式](TAPP_FILE_FORMAT.md)。
 
 列表页支持 **我的 / 站点** 范围、卡片 `1x1`·`2x1` 与登录用户拖拽排序；布局 API 见
-[列表布局](https://github.com/Myriad-You/Myriad/blob/preview/docs/development/tapp/REST_API.md#列表布局-apitappslist-card-sizes)。若声明 `analytics:read`，
+[列表布局](https://github.com/AnivataAI/Myriad/blob/preview/docs/development/tapp/REST_API.md#列表布局-apitappslist-card-sizes)。若声明 `analytics:read`，
 可用 [访问统计 SDK](API_REFERENCE.md#访问统计-api)（admin 完整 summary；user/guest 仅
 访客卡片聚合；关闭采集时 `enabled: false` 短路）。站点 Agent 人设用
 [人设名片](API_REFERENCE.md#人设名片-api)（无需权限；只读名字、心情带、同源立绘路径）。
@@ -276,7 +276,7 @@ Tapp.widgets["my-widget"] = {
 4. 二进制贴图等走 `manifest.assets`，**不要**写进 `download` 表；路径须在包根下的 `assets/`。
 5. 大包在索引填写真实 `size`（字节），≥ 1 MiB 时宿主走客户端下载以显示进度。
 
-官方目录仓库：[Myriad-You/tapp-store](https://github.com/Myriad-You/tapp-store)。
+官方目录仓库：[AnivataAI/tapp-store](https://github.com/AnivataAI/tapp-store)。
 
 ---
 

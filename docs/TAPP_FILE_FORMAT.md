@@ -4,7 +4,7 @@
 （`source=direct` 或 `source=store`），以及本文件描述的文件安装 `POST /api/tapps/install-file`
 （multipart 字段名 `file`）。不存在 `/api/tapp-store` 路由。
 
-开发模型与运行时边界见 [Tapp 架构](https://github.com/Myriad-You/Myriad/blob/preview/docs/development/tapp/ARCHITECTURE.md)，完整字段见
+开发模型与运行时边界见 [Tapp 架构](https://github.com/AnivataAI/Myriad/blob/preview/docs/development/tapp/ARCHITECTURE.md)，完整字段见
 [Manifest 配置](MANIFEST.md)。远程目录安装（非 ZIP）见
 [Tapp 商店](STORE.md)。
 

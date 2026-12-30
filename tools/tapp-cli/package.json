@@ -33,11 +33,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Myriad-You/myriad-tapp.git",
+    "url": "git+https://github.com/AnivataAI/myriad-tapp.git",
     "directory": "tools/tapp-cli"
   },
-  "homepage": "https://github.com/Myriad-You/myriad-tapp/tree/main/tools/tapp-cli",
+  "homepage": "https://github.com/AnivataAI/myriad-tapp/tree/main/tools/tapp-cli",
   "bugs": {
-    "url": "https://github.com/Myriad-You/myriad-tapp/issues"
+    "url": "https://github.com/AnivataAI/myriad-tapp/issues"
   }
 }
