@@ -2,7 +2,7 @@
 
 本文件面向在本仓库工作的 AI 代理。人类读者请从 `README.md` 开始。
 
-本仓库是 Myriad 的应用层：契约、规则、CLI、作者文档和 TypeScript 运行时。站点（[Myriad-You/Myriad](https://github.com/Myriad-You/Myriad)）以子模块 `tapp/` 钉住本仓库；改动只有经过一次钉住才会到达站点。
+本仓库是 Myriad 的应用层：契约、规则、CLI、作者文档和 TypeScript 运行时。站点（[AnivataAI/Myriad](https://github.com/AnivataAI/Myriad)）以子模块 `tapp/` 钉住本仓库；改动只有经过一次钉住才会到达站点。
 
 ## 事实纪律
 
